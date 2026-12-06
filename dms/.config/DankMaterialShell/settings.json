@@ -24,7 +24,6 @@
   "padHours12Hour": false,
   "useFahrenheit": false,
   "windSpeedUnit": "kmh",
-  "syncComponentAnimationSpeeds": true,
   "enableRippleEffects": true,
   "blurEnabled": false,
   "blurForegroundLayers": true,
@@ -153,7 +152,7 @@
   "appDrawerSectionViewModes": {},
   "niriOverviewOverlayEnabled": true,
   "dankLauncherV2Size": "compact",
-  "dankLauncherV2BorderEnabled": false,
+  "dankLauncherV2BorderEnabled": true,
   "dankLauncherV2BorderThickness": 2,
   "dankLauncherV2BorderColor": "primary",
   "dankLauncherV2ShowFooter": true,
@@ -318,13 +317,19 @@
       "rightWidgets": [
         {
           "id": "cpuUsage",
-          "enabled": true,
-          "minimumWidth": true
+          "enabled": true
         },
         {
           "id": "memUsage",
-          "enabled": true,
-          "minimumWidth": true
+          "enabled": true
+        },
+        {
+          "id": "keyboard_layout_name",
+          "enabled": true
+        },
+        {
+          "id": "clipboard",
+          "enabled": true
         },
         {
           "id": "clock",
@@ -678,7 +683,9 @@
           "widgetId": "dockTrash",
           "enabled": true
         }
-      ]
+      ],
+      "showEditWidgetsInContextMenu": true,
+      "showRunningApps": true
     }
   ],
   "barElevationEnabled": false,
@@ -689,5 +696,11 @@
   "floatingWindowSyncGlobal": true,
   "floatingWindowTransparency": 0.8,
   "floatingWindowForegroundTransparency": 1,
-  "floatingWindowTitleBars": true
+  "floatingWindowTitleBars": true,
+  "avatarRing": "none",
+  "launcherStyle": "full",
+  "niriOverviewLauncherStyle": "full",
+  "controlCenterColumns": 8,
+  "connectedFrameBarStyleBackups": {},
+  "frameEnabled": false
 }
