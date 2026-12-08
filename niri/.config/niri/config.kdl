@@ -277,3 +277,8 @@ include optional=true "dms/binds.kdl"
 include optional=true "dms/outputs.kdl"
 include optional=true "dms/cursor.kdl"
 include optional=true "dms/input.kdl"
+
+binds {
+    Mod+H { focus-column-left; }
+    Mod+J { focus-column-right; }
+}
